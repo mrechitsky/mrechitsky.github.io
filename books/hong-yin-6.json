@@ -1,0 +1,6883 @@
+{
+  "id": "hong-yin-6",
+  "title": "Хун Инь-6",
+  "author": "Ли Хунчжи",
+  "language": "ru",
+  "category": "Стихи",
+  "source": "falundafa.org",
+  "blocks": [
+    {
+      "id": "b0",
+      "kind": "p",
+      "text": "Хун Инь\n\n(6)",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b1",
+      "kind": "author",
+      "text": "Ли Хунчжи",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b2",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b3",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b4",
+      "kind": "contents",
+      "text": "Содержание",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b5",
+      "kind": "contents",
+      "text": "Пою ради живых существ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b6",
+      "kind": "contents",
+      "text": "Только Творец может спасти тебя",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b7",
+      "kind": "contents",
+      "text": "Надежда живых сущест",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b8",
+      "kind": "contents",
+      "text": "Соглашение",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b9",
+      "kind": "contents",
+      "text": "Тоска ученика",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b10",
+      "kind": "contents",
+      "text": "После пробуждения наступит ясность",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b11",
+      "kind": "contents",
+      "text": "Только ради того, чтобы вернуться на Небо в этой жизни",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b12",
+      "kind": "contents",
+      "text": "Ученики Дафа ведут за собой",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b13",
+      "kind": "contents",
+      "text": "Возвращаясь в Три Сферы",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b14",
+      "kind": "contents",
+      "text": "Ради тебя и всех живых существ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b15",
+      "kind": "contents",
+      "text": "Любовь ученика Дафа",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b16",
+      "kind": "contents",
+      "text": "Упорствуют в своих заблуждениях",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b17",
+      "kind": "contents",
+      "text": "Нет другого выбора",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b18",
+      "kind": "contents",
+      "text": "Превратятся в прах",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b19",
+      "kind": "contents",
+      "text": "Божественное откровение",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b20",
+      "kind": "contents",
+      "text": "Милоcердие без слов",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b21",
+      "kind": "contents",
+      "text": "Житейские бури",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b22",
+      "kind": "contents",
+      "text": "Понявший услышанное обретёт счастье",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b23",
+      "kind": "contents",
+      "text": "Смести мирскую пыль",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b24",
+      "kind": "contents",
+      "text": "Священность",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b25",
+      "kind": "contents",
+      "text": "Пророчество",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b26",
+      "kind": "contents",
+      "text": "Направление к спасению",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b27",
+      "kind": "contents",
+      "text": "Новое пятитысячелетие",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b28",
+      "kind": "contents",
+      "text": "Танцоры Shen Yun",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b29",
+      "kind": "contents",
+      "text": "Вернитесь на Небо, совершенствуясь по Дафа",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b30",
+      "kind": "contents",
+      "text": "Бедствие",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b31",
+      "kind": "contents",
+      "text": "Созерцая Луну",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b32",
+      "kind": "contents",
+      "text": "Трудно скрыть",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b33",
+      "kind": "contents",
+      "text": "Взойти на Корабль спасения",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b34",
+      "kind": "contents",
+      "text": "Отбрось человеческое сердце, и проявится путь к Богу",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b35",
+      "kind": "contents",
+      "text": "Те, кто упорствует в своих заблуждениях, пребывают в иллюзии",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b36",
+      "kind": "contents",
+      "text": "Неверящий – глупец",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b37",
+      "kind": "contents",
+      "text": "Обрести спасение, идя по пути к Богу",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b38",
+      "kind": "contents",
+      "text": "Сочинение",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b39",
+      "kind": "contents",
+      "text": "Сколько тех, кому посчастливится",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b40",
+      "kind": "contents",
+      "text": "Святая Благодать",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b41",
+      "kind": "contents",
+      "text": "Ухватить нить предопределённости",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b42",
+      "kind": "contents",
+      "text": "Неустанно тружусь ради этого",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b43",
+      "kind": "contents",
+      "text": "Кто знает принципы",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b44",
+      "kind": "contents",
+      "text": "Трудно спасать людей, трудно спасти самого себя",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b45",
+      "kind": "contents",
+      "text": "Совершенствование по Дафа – это путь возвращения на Небо",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b46",
+      "kind": "contents",
+      "text": "Впечатление",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b47",
+      "kind": "contents",
+      "text": "На дороге к Богу не будет отклонений/a>",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b48",
+      "kind": "contents",
+      "text": "Нельзя потерпеть поражение",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b49",
+      "kind": "contents",
+      "text": "Я пою священную песнь",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b50",
+      "kind": "contents",
+      "text": "Одна мысль потрясает",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b51",
+      "kind": "contents",
+      "text": "Что такое счастье",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b52",
+      "kind": "contents",
+      "text": "Shen Yun – это надежда",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b53",
+      "kind": "contents",
+      "text": "Излучающий свет",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b54",
+      "kind": "contents",
+      "text": "Пришёл, чтобы тебя спасти",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b55",
+      "kind": "contents",
+      "text": "Моя песнь",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b56",
+      "kind": "contents",
+      "text": "Вера",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b57",
+      "kind": "contents",
+      "text": "В хаотичном мире всё зависит от сердца человека",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b58",
+      "kind": "contents",
+      "text": "Человеческое сердце создаёт преграду",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b59",
+      "kind": "contents",
+      "text": "Редчайший шанс выпадает только один раз – именно сейчас",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b60",
+      "kind": "contents",
+      "text": "Человеческая жизнь – это ожидание",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b61",
+      "kind": "contents",
+      "text": "Снова проявится милосердие",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b62",
+      "kind": "contents",
+      "text": "Аромат Милосердия",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b63",
+      "kind": "contents",
+      "text": "Сердца людей раскрываются через добро и зло",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b64",
+      "kind": "contents",
+      "text": "Выбор",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b65",
+      "kind": "contents",
+      "text": "Фа находится в человеческом мире",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b66",
+      "kind": "contents",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b67",
+      "kind": "contents",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b68",
+      "kind": "contents",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b69",
+      "kind": "h2",
+      "text": "Пою ради живых существ",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b70",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b71",
+      "kind": "verse",
+      "text": "Пятитысячелетняя цивилизация – это прямой путь возвращения на Небо",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b72",
+      "kind": "verse",
+      "text": "Она такая богатая и великолепная, что даже Боги приходят в восхищение",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b73",
+      "kind": "verse",
+      "text": "Древняя мудрость – это Богами указанный путь",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b74",
+      "kind": "verse",
+      "text": "Современные представления и поведение следуют за демонами",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b75",
+      "kind": "verse",
+      "text": "Атеизм и теория эволюции распространяют яд",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b76",
+      "kind": "verse",
+      "text": "Отказавшись от традиций, стали подобны высохшему озеру",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b77",
+      "kind": "verse",
+      "text": "Большинство людей в мире воплощённые Боги, ожидающие Творца",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b78",
+      "kind": "verse",
+      "text": "Только возвращение на Небо – твоё истинное счастье",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b79",
+      "kind": "verse",
+      "text": "Мы танцуем ради спасения людей",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b80",
+      "kind": "verse",
+      "text": "Каждая нота наполнена милосердием",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b81",
+      "kind": "verse",
+      "text": "Это Творец призвал меня петь о спасении",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b82",
+      "kind": "date",
+      "text": "Лондон, 26 января 2010 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b83",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b84",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b85",
+      "kind": "h2",
+      "text": "Только Творец может спасти тебя",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b86",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b87",
+      "kind": "verse",
+      "text": "Люди уже находятся в тяжких бедствиях, просто не осознают этого",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b88",
+      "kind": "verse",
+      "text": "Только вернувшись к традициям, можно спастись и очиститься",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b89",
+      "kind": "verse",
+      "text": "Вы вредите себе современными представлениями и поступками",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b90",
+      "kind": "verse",
+      "text": "Атеизм и теория эволюции – обман красного дьявола",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b91",
+      "kind": "verse",
+      "text": "Формирование-стабильность-разложение-уничтожение – это Закон, и Небо уже разлагается",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b92",
+      "kind": "verse",
+      "text": "Люди и Боги в опасности, и никто не чувствует себя защищённым",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b93",
+      "kind": "verse",
+      "text": "Большинство мирских людей – это Боги, пришедшие сюда в поисках убежища",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b94",
+      "kind": "verse",
+      "text": "Ждут создания Творцом новой Вселенной и спасения всех живых существ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b95",
+      "kind": "verse",
+      "text": "Посреди великой катастрофы только Он может спасти, больше никто не способен на это",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b96",
+      "kind": "date",
+      "text": "10 декабря 2017 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b97",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b98",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b99",
+      "kind": "verse",
+      "text": "Надежда живых существ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b100",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b101",
+      "kind": "verse",
+      "text": "Большинство людей – воплощённые Боги, ожидающие Создателя",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b102",
+      "kind": "verse",
+      "text": "Перерождаясь снова и снова, забыли свои клятвы, состояние их сердец изменилось",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b103",
+      "kind": "verse",
+      "text": "Путь обратно на Небо уже открыт, но окутан иллюзиями",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b104",
+      "kind": "verse",
+      "text": "Мутированные представления и поведение могут погубить будущие поколения",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b105",
+      "kind": "verse",
+      "text": "Атеизм и теория эволюции вредят людям",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b106",
+      "kind": "verse",
+      "text": "Красного дьявола и сатану Он уже растоптал",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b107",
+      "kind": "verse",
+      "text": "Ученики Дафа спасают людей тоже по Его велению",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b108",
+      "kind": "verse",
+      "text": "Только знание правды уберёт все препятствия на пути твоего спасения",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b109",
+      "kind": "date",
+      "text": "31 января 2018 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b110",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b111",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b112",
+      "kind": "h2",
+      "text": "Соглашение",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b113",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b114",
+      "kind": "verse",
+      "text": "Жизнь людям дал Создатель",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b115",
+      "kind": "verse",
+      "text": "Он установил людям путь: следовать традициям",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b116",
+      "kind": "verse",
+      "text": "Этот путь позволит обрести Фа, вернуться на Небо и очиститься",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b117",
+      "kind": "verse",
+      "text": "Утратив традиции, можно лишиться человеческой природы",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b118",
+      "kind": "verse",
+      "text": "Современные представления – глубокая яма, наполненная грязью",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b119",
+      "kind": "verse",
+      "text": "Пропаганда атеизма и теория эволюции – повеление красного дьявола",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b120",
+      "kind": "verse",
+      "text": "Большинство людей – это спустившиеся в мир Боги, заключившие с Создателем соглашение",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b121",
+      "kind": "verse",
+      "text": "Обрести Фа, совершенствоваться и преобразовать тело в Божественное – это большая честь",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b122",
+      "kind": "verse",
+      "text": "Ведь ты обещал спасти живых существ своего Небесного мира",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b123",
+      "kind": "date",
+      "text": "26 февраля 2018 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b124",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b125",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b126",
+      "kind": "h2",
+      "text": "Тоска ученика",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b127",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b128",
+      "kind": "verse",
+      "text": "Скитаюсь на Западе, оставив семью в Срединной земле",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b129",
+      "kind": "verse",
+      "text": "Тоскую по родным краям",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b130",
+      "kind": "verse",
+      "text": "Беспокоюсь о любимой девушке.",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b131",
+      "kind": "verse",
+      "text": "Большинство людей – это Боги, спустившиеся в мир",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b132",
+      "kind": "verse",
+      "text": "Ждут, когда Творец их спасёт, и они вернутся в Небесный рай",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b133",
+      "kind": "verse",
+      "text": "Современные представления и поведение – ловушка дьявола",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b134",
+      "kind": "verse",
+      "text": "Атеизм и теория эволюции – это ложь и выдумка",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b135",
+      "kind": "verse",
+      "text": "Из-за распространения правды об этом",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b136",
+      "kind": "verse",
+      "text": "Меня преследуют, и я вынужден скитаться на чужбине",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b137",
+      "kind": "date",
+      "text": "Лето 2018 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b138",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b139",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b140",
+      "kind": "h2",
+      "text": "После пробуждения наступит ясность",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b141",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b142",
+      "kind": "verse",
+      "text": "Блуждают по жизни ради пустой славы",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b143",
+      "kind": "verse",
+      "text": "Не перестают бороться ради выгоды и чувств",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b144",
+      "kind": "verse",
+      "text": "В ловушке болезнетворной кармы, как в грязи и мутной воде",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b145",
+      "kind": "verse",
+      "text": "На закате жизни сожалеют, но ясность приходит слишком поздно",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b146",
+      "kind": "verse",
+      "text": "Жизни изначально были божественными существами",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b147",
+      "kind": "verse",
+      "text": "Бедствие обрушилось на Небосвод, и нет способа его устранить",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b148",
+      "kind": "verse",
+      "text": "Спустились в мир в ожидании Творца,",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b149",
+      "kind": "verse",
+      "text": "Чтобы изжить карму, очиститься от грехов и вернуться в Небесные чертоги.",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b150",
+      "kind": "verse",
+      "text": "Путь к Богу уже открыт, но мешают человеческие сердца",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b151",
+      "kind": "verse",
+      "text": "Атеизм скрывает в себе зло",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b152",
+      "kind": "verse",
+      "text": "Нелепая теория эволюции тем более бездоказательна",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b153",
+      "kind": "verse",
+      "text": "Современные поступки отдаляют от Бога",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b154",
+      "kind": "verse",
+      "text": "Разные представления служат преградой",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b155",
+      "kind": "verse",
+      "text": "Сколько людей обретут спасение, сколько смогут пройти",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b156",
+      "kind": "date",
+      "text": "20 августа 2018 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b157",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b158",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b159",
+      "kind": "h2",
+      "text": "Только ради того, чтобы вернуться на Небо в этой жизни",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b160",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b161",
+      "kind": "verse",
+      "text": "Охватывая десятки тысяч лет",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b162",
+      "kind": "verse",
+      "text": "Проходя слой за слоем Небес",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b163",
+      "kind": "verse",
+      "text": "Спустились в мир в ожидании Творца",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b164",
+      "kind": "verse",
+      "text": "В конце веков Он снова создаёт Небесное Тело, творит Вселенную",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b165",
+      "kind": "verse",
+      "text": "Распространяет Дафа, спасает живых существ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b166",
+      "kind": "verse",
+      "text": "Большинство людей в мире являются переродившимися Богами",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b167",
+      "kind": "verse",
+      "text": "Переносят горе и страдания, ожидая предопределённого момента",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b168",
+      "kind": "verse",
+      "text": "Не позволяйте современным представлениям затуманить ваш взор",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b169",
+      "kind": "verse",
+      "text": "Атеизм и теория эволюции – это абсолютная выдумка",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b170",
+      "kind": "verse",
+      "text": "На протяжении долгого пути из жизни в жизнь связаны судьбой",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b171",
+      "kind": "verse",
+      "text": "Непрерывные перерождения только ради того, чтобы вернуться на Небо в этой жизни",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b172",
+      "kind": "date",
+      "text": "31 августа 2018 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b173",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b174",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b175",
+      "kind": "h2",
+      "text": "Ученики Дафа ведут за собой",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b176",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b177",
+      "kind": "verse",
+      "text": "Великое бедствие в конце времён не будет длиться долго",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b178",
+      "kind": "verse",
+      "text": "Мирские люди изначально были царями на Небе",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b179",
+      "kind": "verse",
+      "text": "И стали людьми в ожидании Творца",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b180",
+      "kind": "verse",
+      "text": "Снова совершенствуются, чтобы подтвердить свой статус и вернуться в Небесный рай",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b181",
+      "kind": "verse",
+      "text": "Момент судьбы, которого ждали веками, находится рядом",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b182",
+      "kind": "verse",
+      "text": "Однако ради личных выгод люди суетятся изо всех сил",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b183",
+      "kind": "verse",
+      "text": "Спасительная правда распространяется повсюду",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b184",
+      "kind": "verse",
+      "text": "Заблудились в предрассудках, их глаза ослепли",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b185",
+      "kind": "verse",
+      "text": "Откройте душевные замки, чтобы найти правду",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b186",
+      "kind": "h2",
+      "text": "Ученики Дафа ведут за собой",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b187",
+      "kind": "date",
+      "text": "7 сентября 2018 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b188",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b189",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b190",
+      "kind": "h2",
+      "text": "Возвращаясь в Три Сферы",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b191",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b192",
+      "kind": "verse",
+      "text": "Многие осени провёл в горной долине",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b193",
+      "kind": "verse",
+      "text": "Закон исправляет Небесное Тело, старая Вселенная завершает своё существование",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b194",
+      "kind": "verse",
+      "text": "Однажды, выйдя на свет, привёл в порядок смутный мир",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b195",
+      "kind": "verse",
+      "text": "Хаотичной нечисти и испорченным людям не убежать",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b196",
+      "kind": "date",
+      "text": "23 сентября 2018 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b197",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b198",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b199",
+      "kind": "h2",
+      "text": "Ради тебя и всех живых существ",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b200",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b201",
+      "kind": "verse",
+      "text": "Прекрасные времена остались только в моей памяти",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b202",
+      "kind": "verse",
+      "text": "Сколько дней и ночей были овеяны тёплым ветром любви",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b203",
+      "kind": "verse",
+      "text": "Репрессии вернули всё к изначальному чаянию",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b204",
+      "kind": "verse",
+      "text": "Преследование заставляет тебя волноваться обо мне и страдать, не зная покоя",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b205",
+      "kind": "verse",
+      "text": "Многие люди – это переродившиеся Боги, ожидающие Творца",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b206",
+      "kind": "verse",
+      "text": "Атеизм и теория эволюции обманывают людей",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b207",
+      "kind": "verse",
+      "text": "Современные представления и поступки – это тупик, из которого нет выхода",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b208",
+      "kind": "verse",
+      "text": "Смысл человеческой жизни: вернуться в Небесные чертоги.",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b209",
+      "kind": "verse",
+      "text": "Чтобы разъяснить правду живым существам",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b210",
+      "kind": "verse",
+      "text": "И уберечь их от бед",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b211",
+      "kind": "verse",
+      "text": "Оставляю прекрасные времена только в своей памяти",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b212",
+      "kind": "date",
+      "text": "12 декабря 2018 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b213",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b214",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b215",
+      "kind": "h2",
+      "text": "Любовь ученика Дафа",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b216",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b217",
+      "kind": "verse",
+      "text": "Вернуться к исходной точке – нет другого выхода",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b218",
+      "kind": "verse",
+      "text": "Преследование продолжается, и я не хочу доставлять тебе неприятностей",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b219",
+      "kind": "verse",
+      "text": "Давай расстанемся, чтобы ты не пострадала.",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b220",
+      "kind": "verse",
+      "text": "Ведь я хочу рассказать людям, в чём смысл их жизни",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b221",
+      "kind": "verse",
+      "text": "Большинство людей в мире воплощённые Боги, ожидающие Творца",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b222",
+      "kind": "verse",
+      "text": "Атеизм и теория эволюции разрушают человечество",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b223",
+      "kind": "verse",
+      "text": "Современные представления и поведение ведут к неудачам в жизни",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b224",
+      "kind": "verse",
+      "text": "Ради того, чтобы и ты, и мирские люди смогли обрести спасение",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b225",
+      "kind": "verse",
+      "text": "Я должен распространять эту правду по всему миру",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b226",
+      "kind": "date",
+      "text": "23 декабря 2018 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b227",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b228",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b229",
+      "kind": "h2",
+      "text": "Упорствуют в своих заблуждениях",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b230",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b231",
+      "kind": "verse",
+      "text": "Темны и угрюмы облака – не видно света",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b232",
+      "kind": "verse",
+      "text": "Ученики Фа постоянно предлагают спасение от бедствия",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b233",
+      "kind": "verse",
+      "text": "В конце времён мирские люди поклоняются только деньгам",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b234",
+      "kind": "verse",
+      "text": "Одержимы своими заблуждениями, помогают злому духу",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b235",
+      "kind": "verse",
+      "text": "Их грехи огромны, но они всё ещё не пробудились",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b236",
+      "kind": "verse",
+      "text": "Мир был создан, чтобы ты вернулся в Небесное Царство",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b237",
+      "kind": "date",
+      "text": "1 января 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b238",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b239",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b240",
+      "kind": "h2",
+      "text": "Нет другого выбора",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b241",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b242",
+      "kind": "verse",
+      "text": "Я встретил тебя на жизненном пути",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b243",
+      "kind": "verse",
+      "text": "И любовь поселилась в наших сердцах",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b244",
+      "kind": "verse",
+      "text": "Но меня преследуют, и я не хочу, чтобы это коснулось тебя",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b245",
+      "kind": "verse",
+      "text": "Мы расстались – нет другого выбора",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b246",
+      "kind": "verse",
+      "text": "Большинство людей в мире – это переродившиеся Боги.",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b247",
+      "kind": "verse",
+      "text": "Ждут спасения Создателем",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b248",
+      "kind": "verse",
+      "text": "Атеизм и теория эволюции – это ложные доктрины",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b249",
+      "kind": "verse",
+      "text": "Современными представлениями и поведением люди вредят себе",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b250",
+      "kind": "verse",
+      "text": "Из-за распространения этой важной информации",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b251",
+      "kind": "verse",
+      "text": "Меня преследуют, и мы вынуждены расстаться",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b252",
+      "kind": "verse",
+      "text": "Когда красный прилив отступит, мы с тобой снова будем вместе",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b253",
+      "kind": "date",
+      "text": "6 января 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b254",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b255",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b256",
+      "kind": "h2",
+      "text": "Превратятся в прах",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b257",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b258",
+      "kind": "verse",
+      "text": "Большинство людей пришли на Землю ради Фа",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b259",
+      "kind": "verse",
+      "text": "Но как только вошли в суетный мир, сразу погрузились в заблуждение",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b260",
+      "kind": "verse",
+      "text": "Ничто не пробуждает их: ни широкое распространение Фа, ни репрессии",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b261",
+      "kind": "verse",
+      "text": "Жизни, стремящиеся к богатству и выгоде, превратятся в прах",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b262",
+      "kind": "date",
+      "text": "22 января 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b263",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b264",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b265",
+      "kind": "h2",
+      "text": "Божественное откровение",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b266",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b267",
+      "kind": "verse",
+      "text": "Танцы рассеивают мглу твоей кармы",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b268",
+      "kind": "verse",
+      "text": "Божественная музыка проникает сквозь преграду заблуждений, пробуждая твою изначальную природу",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b269",
+      "kind": "verse",
+      "text": "Это милость Творца",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b270",
+      "kind": "verse",
+      "text": "Отбрось уродливую оболочку современных представлений и поступков",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b271",
+      "kind": "verse",
+      "text": "Верни свою доброту и простоту",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b272",
+      "kind": "verse",
+      "text": "Атеизм и теория эволюции – это ядовитый рак для живого существа",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b273",
+      "kind": "verse",
+      "text": "Путь традиций – это дорога на священный помост в Небесах,",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b274",
+      "kind": "verse",
+      "text": "Божественное откровение для спасения живых существ.",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b275",
+      "kind": "verse",
+      "text": "То, что ты ощущаешь и видишь, было запланировано Им",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b276",
+      "kind": "verse",
+      "text": "Смело иду против течения, спасаю с милосердием",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b277",
+      "kind": "verse",
+      "text": "Shen Yun – это моя душа",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b278",
+      "kind": "date",
+      "text": "23 января 2019 года в Эдинбурге",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b279",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b280",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b281",
+      "kind": "h2",
+      "text": "Милоcердие без слов",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b282",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b283",
+      "kind": "verse",
+      "text": "Мы танцуем, неся энергию спасения",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b284",
+      "kind": "verse",
+      "text": "Музыка насквозь пронизывает твоё существо, пробуждая доброту",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b285",
+      "kind": "verse",
+      "text": "Прекрасные цвета восстанавливают изначальную природу людей",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b286",
+      "kind": "verse",
+      "text": "Не верь лжи теории эволюции",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b287",
+      "kind": "verse",
+      "text": "Современные представления и поведение изменяют облик людей",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b288",
+      "kind": "verse",
+      "text": "Мы проявляем милосердие Творца",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b289",
+      "kind": "verse",
+      "text": "Милосердие без слов зажигает луч твоей надежды",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b290",
+      "kind": "date",
+      "text": "25 января 2019 года в Эдинбурге",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b291",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b292",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b293",
+      "kind": "h2",
+      "text": "Житейские бури",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b294",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b295",
+      "kind": "verse",
+      "text": "Находясь в кругах перерождений, спасаю десятисторонний мир",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b296",
+      "kind": "verse",
+      "text": "Смотрю смерти в лицо – воля всё твёрже",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b297",
+      "kind": "verse",
+      "text": "Никто не узнает, через какие невзгоды я прошёл",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b298",
+      "kind": "verse",
+      "text": "Один на высоте взираю на житейские бури",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b299",
+      "kind": "date",
+      "text": "29 января 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b300",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b301",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b302",
+      "kind": "h2",
+      "text": "Понявший услышанное обретёт счастье",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b303",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b304",
+      "kind": "verse",
+      "text": "Холодный ветер дует в лицо",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b305",
+      "kind": "verse",
+      "text": "Но моё сердце согревает Дафа",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b306",
+      "kind": "verse",
+      "text": "Безумие, основанное на лжи, не продлится долго",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b307",
+      "kind": "verse",
+      "text": "Творец спасает людей, возвращая их в Небесные чертоги",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b308",
+      "kind": "verse",
+      "text": "Большинство людей – это переродившиеся Боги, не пребывайте в обмане",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b309",
+      "kind": "verse",
+      "text": "Современные представления и поступки не приведут к счастью",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b310",
+      "kind": "verse",
+      "text": "Атеизм и теория эволюции сбивают с пути.",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b311",
+      "kind": "verse",
+      "text": "Ради того, чтобы поделиться с людьми правдой об этом",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b312",
+      "kind": "verse",
+      "text": "Я не боюсь репрессий и бешенства зла",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b313",
+      "kind": "verse",
+      "text": "И в лютый мороз, и в палящий зной я всё же распространяю правду",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b314",
+      "kind": "date",
+      "text": "16 февраля 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b315",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b316",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b317",
+      "kind": "h2",
+      "text": "Смести мирскую пыль",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b318",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b319",
+      "kind": "verse",
+      "text": "Большинство людей в мире – это Боги, переродившиеся в человеческих телах",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b320",
+      "kind": "verse",
+      "text": "Группа за группой пришли ради Фа",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b321",
+      "kind": "verse",
+      "text": "В потоке перерождений позабыли о своём первоначальном чаянии",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b322",
+      "kind": "verse",
+      "text": "Погружённые в славу, выгоды и чувства окутаны заблуждением",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b323",
+      "kind": "verse",
+      "text": "Современные представления и поведение ведут к краю пропасти",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b324",
+      "kind": "verse",
+      "text": "Атеизм и теория эволюции заставляют блуждать на дьявольском пути",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b325",
+      "kind": "verse",
+      "text": "Творец пришёл, чтобы спасти Три Начала",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b326",
+      "kind": "verse",
+      "text": "Сотни тысяч лет ожидания не были напрасными",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b327",
+      "kind": "verse",
+      "text": "Если понимаешь это, отыщи правду",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b328",
+      "kind": "verse",
+      "text": "Творец велел мне смести мирскую пыль, которая окутала тебя",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b329",
+      "kind": "date",
+      "text": "31 марта 2019 года, Сиэтл (США)",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b330",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b331",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b332",
+      "kind": "h2",
+      "text": "Священность",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b333",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b334",
+      "kind": "verse",
+      "text": "Мы прибыли из далёких восточных земель",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b335",
+      "kind": "verse",
+      "text": "Неся священную миссию",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b336",
+      "kind": "verse",
+      "text": "Храня в сердце милосердие",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b337",
+      "kind": "verse",
+      "text": "Большинство людей – сошедшие в мир Боги",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b338",
+      "kind": "verse",
+      "text": "Заблудившись в славе, выгодах и чувствах, сами наносят себе вред",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b339",
+      "kind": "verse",
+      "text": "Современные представления и поведение сбивают с пути",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b340",
+      "kind": "verse",
+      "text": "За атеизмом и теорией эволюции скрывается коварный замысел",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b341",
+      "kind": "verse",
+      "text": "Обрести Фа и вернуться на Небо – это твоё чаяние",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b342",
+      "kind": "verse",
+      "text": "Небесные врата уже открыты, но не надолго",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b343",
+      "kind": "verse",
+      "text": "То, что я тебе говорю, – правда",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b344",
+      "kind": "verse",
+      "text": "Это Творец велит мне спасать людей, чтобы они вернулись на Небеса",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b345",
+      "kind": "date",
+      "text": "8 апреля 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b346",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b347",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b348",
+      "kind": "h2",
+      "text": "Пророчество",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b349",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b350",
+      "kind": "verse",
+      "text": "В моём детстве распространялось пророчество, переданное предками:",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b351",
+      "kind": "verse",
+      "text": "Красное бедствие принесёт в мир смуту на десятки лет",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b352",
+      "kind": "verse",
+      "text": "Нравственность и традиции будут полностью разрушены",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b353",
+      "kind": "verse",
+      "text": "В конце времён мирские люди будут признавать только деньги.",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b354",
+      "kind": "verse",
+      "text": "Это пророчество проявляется прямо на наших глазах",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b355",
+      "kind": "verse",
+      "text": "Современные представления и поведение ведут к опасной черте",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b356",
+      "kind": "verse",
+      "text": "Атеизм и теория эволюции наполнены ложью",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b357",
+      "kind": "verse",
+      "text": "Преследование учеников Дафа – это невиданное злодеяние",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b358",
+      "kind": "verse",
+      "text": "Пророчество гласит, что люди должны сохранять доброту и управлять своим сердцем",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b359",
+      "kind": "verse",
+      "text": "Когда красный прилив отступит, проявятся святые",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b360",
+      "kind": "verse",
+      "text": "Поскольку Творец переродился в мире, он спасает людей, проявляя к ним жалость",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b361",
+      "kind": "verse",
+      "text": "Отыщи Его и обретёшь спасение, вернувшись на Небо на золотом лотосе",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b362",
+      "kind": "date",
+      "text": "25 апреля 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b363",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b364",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b365",
+      "kind": "h2",
+      "text": "Направление к спасению",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b366",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b367",
+      "kind": "verse",
+      "text": "В конце времён спасая людей, я пою песню о правде",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b368",
+      "kind": "verse",
+      "text": "Противодействовать красному приливу можно верой в Бога",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b369",
+      "kind": "verse",
+      "text": "Поэтому меня преследуют, и я вынужден скитаться по миру",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b370",
+      "kind": "verse",
+      "text": "Лишился почёта и славы, богатства и статуса, но это не беспокоит меня",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b371",
+      "kind": "verse",
+      "text": "Спасение людей – это моя миссия, о которой нельзя забывать",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b372",
+      "kind": "verse",
+      "text": "Творец уже спустился в мир и раскрыл Небесный Закон",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b373",
+      "kind": "verse",
+      "text": "Большинство людей в мире – это переродившиеся Боги, пришедшие найти последнюю надежду",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b374",
+      "kind": "verse",
+      "text": "Атеизм и теория эволюции – ловушка дьявола",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b375",
+      "kind": "verse",
+      "text": "Современные представления и поступки – результат утраты разумного мышления",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b376",
+      "kind": "verse",
+      "text": "Сохраняя традиции и человеческую доброту, можно духовно возвыситься",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b377",
+      "kind": "verse",
+      "text": "Это направление к спасению",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b378",
+      "kind": "verse",
+      "text": "Я пою песню о правде, которая может потрясти сердца людей",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b379",
+      "kind": "verse",
+      "text": "И когда красный прилив отступит и смолкнет шум волн, мой голос будет ещё более мощным",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b380",
+      "kind": "verse",
+      "text": "29 апреля 2019 года, в самолёте по пути из Лондона в Лос-Анджелес",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b381",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b382",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b383",
+      "kind": "h2",
+      "text": "Новое пятитысячелетие",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b384",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b385",
+      "kind": "verse",
+      "text": "Грациозные и утончённые девушки, чистые, как нефрит, будто небесные феи",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b386",
+      "kind": "verse",
+      "text": "Оглядываются назад с улыбкой, прекрасны их длинные шёлковые ленты",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b387",
+      "kind": "verse",
+      "text": "Разноцветные рукава развеваются, кружась, напоминая радугу",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b388",
+      "kind": "verse",
+      "text": "Демонстрируют традиции нового пятитысячелетия",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b389",
+      "kind": "date",
+      "text": "26 мая 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b390",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b391",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b392",
+      "kind": "h2",
+      "text": "Танцоры Shen Yun",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b393",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b394",
+      "kind": "verse",
+      "text": "Мастерство танцоров достигло самой вершины, они чемпионы мира по танцам",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b395",
+      "kind": "verse",
+      "text": "Полны энергии, талантливы, с самыми возвышенными устремлениями",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b396",
+      "kind": "verse",
+      "text": "Взмывают ввысь, не сгибая тела, достигают облачных ворот",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b397",
+      "kind": "verse",
+      "text": "Летая и переворачиваясь, объявляют о прибытии Небесных генералов",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b398",
+      "kind": "date",
+      "text": "27 мая 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b399",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b400",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b401",
+      "kind": "h2",
+      "text": "Вернитесь на Небо, совершенствуясь по Дафа",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b402",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b403",
+      "kind": "verse",
+      "text": "Мы храним исходящее из милосердия чаяние",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b404",
+      "kind": "verse",
+      "text": "У нас есть драгоценный свиток, который может спасать людей,",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b405",
+      "kind": "verse",
+      "text": "Явить правду в конце времён.",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b406",
+      "kind": "verse",
+      "text": "Большинство людей в мире пришли с Неба, имея божественное происхождение",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b407",
+      "kind": "verse",
+      "text": "Они ждали, когда Творец спустится в мир и призовёт их",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b408",
+      "kind": "verse",
+      "text": "Он уже пришёл и широко распространяет Дафа",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b409",
+      "kind": "verse",
+      "text": "Чтобы вернуться на Небо нужно с помощью Фа изменить человеческое тело и мышление,",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b410",
+      "kind": "verse",
+      "text": "Освободиться от современного поведения и современных представлений",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b411",
+      "kind": "verse",
+      "text": "Атеизм – величайший обман человечества",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b412",
+      "kind": "verse",
+      "text": "Теория эволюции ещё более абсурдна",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b413",
+      "kind": "verse",
+      "text": "Путь традиций проложен Богами",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b414",
+      "kind": "verse",
+      "text": "Отбросьте предвзятость и предубеждения, чтобы обрести спасение",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b415",
+      "kind": "verse",
+      "text": "Для возвращения на Небо ищите Дафа и совершенствуйтесь",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b416",
+      "kind": "date",
+      "text": "6 июня 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b417",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b418",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b419",
+      "kind": "h2",
+      "text": "Бедствие",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b420",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b421",
+      "kind": "verse",
+      "text": "Владыка в дольнем мире, а Гун – на Небесах",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b422",
+      "kind": "verse",
+      "text": "Находясь в человеческом теле, Исправляет Законом – боги и духи в бешенстве",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b423",
+      "kind": "verse",
+      "text": "Красные призраки и хаотичные боги хулят Дафа",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b424",
+      "kind": "verse",
+      "text": "Хаотичные боги, полностью проявившие себя, уничтожаются",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b425",
+      "kind": "verse",
+      "text": "Грех преследования последователей Фа безмерен",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b426",
+      "kind": "verse",
+      "text": "Небесная твердь скоро изменится – никто не может повлиять",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b427",
+      "kind": "verse",
+      "text": "В конце времён большинство макро- и микромиров наполнены нечистью",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b428",
+      "kind": "verse",
+      "text": "Загружу ими печь для выплавки дань, буду закалять Вселенную",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b429",
+      "kind": "date",
+      "text": "4 июля 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b430",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b431",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b432",
+      "kind": "h2",
+      "text": "Созерцая Луну",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b433",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b434",
+      "kind": "verse",
+      "text": "В горах хочу полную Луну взять в руки",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b435",
+      "kind": "verse",
+      "text": "Живые существа в обширном Небосводе радуются,",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b436",
+      "kind": "verse",
+      "text": "Хотя в Сфере Фа и нет чувств.",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b437",
+      "kind": "verse",
+      "text": "Перемены в Небе будут подобны огромному разливу",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b438",
+      "kind": "verse",
+      "text": "Красные дьяволы в Трёх Сферах дрожат от страха",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b439",
+      "kind": "verse",
+      "text": "Те живые существа, которые получили спасение, прыгают от радости",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b440",
+      "kind": "verse",
+      "text": "Нечисть, приводившая мир в хаос, будет полностью уничтожена",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b441",
+      "kind": "verse",
+      "text": "Под Луной слушаю священную музыку",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b442",
+      "kind": "date",
+      "text": "15 августа 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b443",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b444",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b445",
+      "kind": "h2",
+      "text": "Трудно скрыть",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b446",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b447",
+      "kind": "verse",
+      "text": "В кругах перерождений, где же твой Дом?",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b448",
+      "kind": "verse",
+      "text": "Под влиянием славы, выгод и чувств говорят об удачах и поражениях",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b449",
+      "kind": "verse",
+      "text": "Большинство людей в мире пришли с Небес,",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b450",
+      "kind": "verse",
+      "text": "Чтобы дождаться Творца.",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b451",
+      "kind": "verse",
+      "text": "Современные представления далеко уводят от Бога",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b452",
+      "kind": "verse",
+      "text": "Теория эволюции не выносит света дня",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b453",
+      "kind": "verse",
+      "text": "Атеизм губит людей",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b454",
+      "kind": "verse",
+      "text": "И затмевает людям надежду",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b455",
+      "kind": "verse",
+      "text": "Дафа, ведущий обратно на Небо, уже распространяется",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b456",
+      "kind": "verse",
+      "text": "Ученики Дафа знают правду",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b457",
+      "kind": "verse",
+      "text": "Развейте сомнения, разгадайте тайну, и откроется дорога к Богу",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b458",
+      "kind": "date",
+      "text": "23 августа 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b459",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b460",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b461",
+      "kind": "h2",
+      "text": "Взойти на Корабль спасения",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b462",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b463",
+      "kind": "verse",
+      "text": "Мы пришли из глубин Небесного Тела",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b464",
+      "kind": "verse",
+      "text": "Помогаем Творцу спасать людей, выходим на сцену",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b465",
+      "kind": "verse",
+      "text": "Это священная миссия",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b466",
+      "kind": "verse",
+      "text": "Это надежда бесчисленных живых существ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b467",
+      "kind": "verse",
+      "text": "Большинство мирских людей – воплощённые Боги, погружённые в заблуждение",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b468",
+      "kind": "verse",
+      "text": "Ждут, когда Он спасёт их, полностью очистит и вернёт на Небо",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b469",
+      "kind": "verse",
+      "text": "Современные представления и поступки – это ядовитый рак",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b470",
+      "kind": "verse",
+      "text": "Тех, кто не верит в Бога, трудно спасти, и в конце времён они будут обращены в прах",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b471",
+      "kind": "verse",
+      "text": "Стремятся к славе, выгодам и чувствам, но выйдут из мира, ничего не унеся с собой",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b472",
+      "kind": "verse",
+      "text": "Взойдя на Корабль спасения, жизни больше не будут страдать",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b473",
+      "kind": "verse",
+      "text": "Взойдя на Корабль спасения, вернутся на Небо и избавятся от иллюзий",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b474",
+      "kind": "date",
+      "text": "24 августа 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b475",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b476",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b477",
+      "kind": "h2",
+      "text": "Отбрось человеческое сердце, и проявится путь к Богу",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b478",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b479",
+      "kind": "verse",
+      "text": "Томимы длительным ожиданием",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b480",
+      "kind": "verse",
+      "text": "Хранят древний обет",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b481",
+      "kind": "verse",
+      "text": "Жизнь за жизнью в кругах перерождений",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b482",
+      "kind": "verse",
+      "text": "Раз за разом море превращается в тутовые рощи.",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b483",
+      "kind": "verse",
+      "text": "Цветы расцветают и увядают, люди ждут предопределённого момента",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b484",
+      "kind": "verse",
+      "text": "Луна снова и снова становится полной, пока люди ждут возвращения на Небеса",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b485",
+      "kind": "verse",
+      "text": "В конце времён Творец пришёл передавать Дафа",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b486",
+      "kind": "verse",
+      "text": "Это и есть заветное желание, с которым в этот мир пришли все живые существа",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b487",
+      "kind": "verse",
+      "text": "В период упадка нравственности отыщи правду и свяжи узы священной судьбы",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b488",
+      "kind": "verse",
+      "text": "Отбрось человеческие чувства и увидишь путь к Богу",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b489",
+      "kind": "date",
+      "text": "24 августа 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b490",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b491",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b492",
+      "kind": "h2",
+      "text": "Те, кто упорствует в своих заблуждениях, пребывают в иллюзии",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b493",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b494",
+      "kind": "verse",
+      "text": "Небо высокое, земля обширная, водные потоки текут вечно",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b495",
+      "kind": "verse",
+      "text": "Глубокая древность – для кого хранится",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b496",
+      "kind": "verse",
+      "text": "Даосы проповедуют принципы Дао, Будды говорят о Фа",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b497",
+      "kind": "verse",
+      "text": "Кто знает, по какой причине было создано всё сущее",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b498",
+      "kind": "date",
+      "text": "25 августа 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b499",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b500",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b501",
+      "kind": "h2",
+      "text": "Неверящий – глупец",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b502",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b503",
+      "kind": "verse",
+      "text": "Осенний ветер пронизывает холодом",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b504",
+      "kind": "verse",
+      "text": "Вступает в свои права закат",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b505",
+      "kind": "verse",
+      "text": "Хулиганы обрели силу и совершают злодеяния целый век",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b506",
+      "kind": "verse",
+      "text": "Мечта о красном тереме рассеивается, как пыль",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b507",
+      "kind": "verse",
+      "text": "Небо и Земля обновлены, кто этим управляет",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b508",
+      "kind": "verse",
+      "text": "Создаю всё ради спасения Неба и Земли",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b509",
+      "kind": "verse",
+      "text": "Праведные принципы исправляют огромную Вселенную",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b510",
+      "kind": "verse",
+      "text": "Великая воля спасает живых существ обратно на Небеса",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b511",
+      "kind": "date",
+      "text": "31 августа 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b512",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b513",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b514",
+      "kind": "h2",
+      "text": "Обрести спасение, идя по пути к Богу",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b515",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b516",
+      "kind": "verse",
+      "text": "Колесо перерождений не останавливается ни на миг",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b517",
+      "kind": "verse",
+      "text": "Многие люди в мире – это духовные существа, пришедшие с Небес",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b518",
+      "kind": "verse",
+      "text": "Скитаются тысячи лет в мирской суете",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b519",
+      "kind": "verse",
+      "text": "Встречайте Творца, чтобы обрести Дафа",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b520",
+      "kind": "verse",
+      "text": "Во имя Его мы спасаем живых существ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b521",
+      "kind": "verse",
+      "text": "Он призывает нас пробудить людей, чтобы они вернулись в Небесный Дворец",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b522",
+      "kind": "verse",
+      "text": "Не позволяйте ложным картинам мира затмить ваш взор",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b523",
+      "kind": "verse",
+      "text": "Современные представления могут заблокировать праведные мысли",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b524",
+      "kind": "verse",
+      "text": "Атеизм и теория эволюции изначально являются необоснованными",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b525",
+      "kind": "verse",
+      "text": "Понимая правду, можно получить спасение, идя по Божественному пути.",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b526",
+      "kind": "date",
+      "text": "31 августа 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b527",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b528",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b529",
+      "kind": "h2",
+      "text": "Сочинение",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b530",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b531",
+      "kind": "verse",
+      "text": "Грандиозный Небосвод простирается в макро и микро",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b532",
+      "kind": "verse",
+      "text": "Опираясь на перила, созерцаю мир",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b533",
+      "kind": "verse",
+      "text": "Судьба красной династии предрешена",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b534",
+      "kind": "verse",
+      "text": "Имена злодеев будут проклинать десятки тысяч лет",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b535",
+      "kind": "verse",
+      "text": "На Землю Китая возвращается человеческая культура",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b536",
+      "kind": "verse",
+      "text": "И на Центральной равнине будут говорить на древнем китайском языке",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b537",
+      "kind": "verse",
+      "text": "Восстановится баланс между Инь и Ян",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b538",
+      "kind": "verse",
+      "text": "Вернусь в столицу и отдохну на возвышенном ложе",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b539",
+      "kind": "date",
+      "text": "3 сентября 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b540",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b541",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b542",
+      "kind": "h2",
+      "text": "Сколько тех, кому посчастливится",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b543",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b544",
+      "kind": "verse",
+      "text": "Деньги не могут победить болезни",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b545",
+      "kind": "verse",
+      "text": "Власть не может управлять жизнью",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b546",
+      "kind": "verse",
+      "text": "Чувства непостоянны, как трава на ветру",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b547",
+      "kind": "verse",
+      "text": "Большинство людей – духовные существа с Небес, имеющие Божественную природу",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b548",
+      "kind": "verse",
+      "text": "Ожидающие повеления Творца о спасении",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b549",
+      "kind": "verse",
+      "text": "Современные представления и поступки несут в себе природу дьявола",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b550",
+      "kind": "verse",
+      "text": "За атеизмом и теорией эволюции скрывается скверна",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b551",
+      "kind": "verse",
+      "text": "Спасительный Дафа уже распространяется; получить его или нет – решай сам",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b552",
+      "kind": "verse",
+      "text": "Сколько людей колеблется, скольким – посчастливится",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b553",
+      "kind": "date",
+      "text": "3 сентября 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b554",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b555",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b556",
+      "kind": "h2",
+      "text": "Святая Благодать",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b557",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b558",
+      "kind": "verse",
+      "text": "Я пою песню, чтобы выразить чувства",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b559",
+      "kind": "verse",
+      "text": "Мой голос рассеивает густой туман и разбивает мглу",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b560",
+      "kind": "verse",
+      "text": "В этот момент происходит милосердное спасение",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b561",
+      "kind": "verse",
+      "text": "Творец уже давно пришёл",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b562",
+      "kind": "verse",
+      "text": "Современные представления – это ядовитый рак",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b563",
+      "kind": "verse",
+      "text": "Атеизм вытесняет божественную природу",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b564",
+      "kind": "verse",
+      "text": "Теория эволюции придумана глупцами",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b565",
+      "kind": "verse",
+      "text": "Моя песня – это правда, смысл её слов очень ясный",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b566",
+      "kind": "verse",
+      "text": "Каждый звук проникает в тело, пробуждая мудрость",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b567",
+      "kind": "verse",
+      "text": "Божественный путь спасения людей исходит со сцены",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b568",
+      "kind": "verse",
+      "text": "Дафа Творящий создаёт Божественную предопределённость",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b569",
+      "kind": "verse",
+      "text": "Святая Благодать безмерна, путь к Богу открыт",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b570",
+      "kind": "date",
+      "text": "7 сентября 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b571",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b572",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b573",
+      "kind": "h2",
+      "text": "Ухватить нить предопределённости",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b574",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b575",
+      "kind": "verse",
+      "text": "С большой высоты взираю на многообразие мира",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b576",
+      "kind": "verse",
+      "text": "Звонкая песнь, исполненная милосердия, разбивает туман заблуждения",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b577",
+      "kind": "verse",
+      "text": "На Западе и на Востоке распространяется сладкая роса,",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b578",
+      "kind": "verse",
+      "text": "Широко спасая живых существ, выводя их за пределы этого мира.",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b579",
+      "kind": "verse",
+      "text": "Большинство мирских людей – это Святые с Небес",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b580",
+      "kind": "verse",
+      "text": "Они горько страдают ради спасения своих небесных существ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b581",
+      "kind": "verse",
+      "text": "Для возвращения на Небо нужно дождаться Творца",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b582",
+      "kind": "verse",
+      "text": "Он заново создаст им Божественное тело и спасёт, вернув на Небо",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b583",
+      "kind": "date",
+      "text": "7 сентября 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b584",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b585",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b586",
+      "kind": "h2",
+      "text": "Неустанно тружусь ради этого",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b587",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b588",
+      "kind": "verse",
+      "text": "Снова и снова рассказываю правду",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b589",
+      "kind": "verse",
+      "text": "Почему смотришь, но не видишь",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b590",
+      "kind": "verse",
+      "text": "Тебя напугало преследование?",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b591",
+      "kind": "verse",
+      "text": "Или ложь одурачила тебя?",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b592",
+      "kind": "verse",
+      "text": "Большинство людей пришли с божественных дворцов в Небесных мирах",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b593",
+      "kind": "verse",
+      "text": "Спустились в мир и ждут знамений, так как в конце времён Небесное Тело постигнет бедствие",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b594",
+      "kind": "verse",
+      "text": "Создатель уже завершил сотворение нового Небесного тела, как и обещал",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b595",
+      "kind": "verse",
+      "text": "Дафа распространяется в мире, спасение зависит от мыслей людей",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b596",
+      "kind": "verse",
+      "text": "Те, у кого злые помыслы, губят себя",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b597",
+      "kind": "verse",
+      "text": "Путь к Богу проложен для тех, у кого добрые мысли",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b598",
+      "kind": "verse",
+      "text": "Ради этого я неустанно рассказываю правду",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b599",
+      "kind": "date",
+      "text": "20 сентября 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b600",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b601",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b602",
+      "kind": "h2",
+      "text": "Кто знает принципы",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b603",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b604",
+      "kind": "verse",
+      "text": "Зазвучал Дафа, поднялась пыль",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b605",
+      "kind": "verse",
+      "text": "Коммунистические негодяи поднимают чёрный дым и смрад",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b606",
+      "kind": "verse",
+      "text": "Со многих уровней Небесного тела оседает прах",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b607",
+      "kind": "verse",
+      "text": "Небо во мгле и земля во мраке, всё портится и нет этому предела",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b608",
+      "kind": "verse",
+      "text": "В процессе уничтожения, кто ещё является Богом",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b609",
+      "kind": "verse",
+      "text": "Создание помех Творцу – это безмерный грех",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b610",
+      "kind": "verse",
+      "text": "Во время формирования и стабильности Небосвод пребывал в Дао.",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b611",
+      "kind": "verse",
+      "text": "Когда наступил период разложения – он отошёл от Дао, все стали эгоистичными",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b612",
+      "kind": "verse",
+      "text": "В конце времён стали плохими и злыми – их ждёт уничтожение",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b613",
+      "kind": "verse",
+      "text": "В этот момент сколько людей обретут спасение",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b614",
+      "kind": "verse",
+      "text": "Небо и Земля утратили праведность, кто сможет понять принципы",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b615",
+      "kind": "date",
+      "text": "20 сентября 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b616",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b617",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b618",
+      "kind": "h2",
+      "text": "Трудно спасать людей, трудно спасти самого себя",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b619",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b620",
+      "kind": "verse",
+      "text": "Ученики Дафа, совершенствоваться нетрудно",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b621",
+      "kind": "verse",
+      "text": "Просто повсюду препятствуют многочисленные мирские желания",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b622",
+      "kind": "verse",
+      "text": "Человек высоких способностей, сталкиваясь с невзгодами, с улыбкой преодолевает их",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b623",
+      "kind": "verse",
+      "text": "Человек средних способностей, встречаясь с преградой, не может остаться невозмутимым",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b624",
+      "kind": "verse",
+      "text": "Человек незначительных способностей бесконечно убирает привязанности",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b625",
+      "kind": "verse",
+      "text": "Дафа распространяется в мире, и это очень необыкновенно",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b626",
+      "kind": "verse",
+      "text": "Спасите людей, спасите себя и, достигнув Полного Совершенства, вернётесь Домой",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b627",
+      "kind": "verse",
+      "text": "Сколько смогут этого добиться, а у скольких это останется пустыми словами",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b628",
+      "kind": "date",
+      "text": "22 сентября 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b629",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b630",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b631",
+      "kind": "h2",
+      "text": "Совершенствование по Дафа – это путь возвращения на Небо",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b632",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b633",
+      "kind": "verse",
+      "text": "Живое существо подобно одинокому челну",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b634",
+      "kind": "verse",
+      "text": "Когда всё стабильно и спокойно – нет печалей и тревог",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b635",
+      "kind": "verse",
+      "text": "А в бурю терпит неудачи и становится беспомощным",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b636",
+      "kind": "verse",
+      "text": "Где же берег, неизвестно, где будет остановка",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b637",
+      "kind": "verse",
+      "text": "Многие люди пришли с Небес, но забыли о своей миссии",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b638",
+      "kind": "verse",
+      "text": "Атеизм и теория эволюции сковывает их божественную природу",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b639",
+      "kind": "verse",
+      "text": "Сохраняйте доброту, не опускайтесь вслед за упадком нравов",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b640",
+      "kind": "verse",
+      "text": "Когда всё мутирует, придерживайтесь традиций – вокруг находятся Боги",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b641",
+      "kind": "h2",
+      "text": "Совершенствование по Дафа – это путь возвращения на Небо",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b642",
+      "kind": "date",
+      "text": "27 сентября 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b643",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b644",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b645",
+      "kind": "h2",
+      "text": "Впечатление",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b646",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b647",
+      "kind": "verse",
+      "text": "Облака и туман окутали террасу",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b648",
+      "kind": "verse",
+      "text": "Ароматный дым у лица",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b649",
+      "kind": "verse",
+      "text": "Укромное живописное место за пределами бренного мира",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b650",
+      "kind": "verse",
+      "text": "Здесь так спокойно – сбрасываю человеческое тело",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b651",
+      "kind": "date",
+      "text": "27 сентября 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b652",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b653",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b654",
+      "kind": "verse",
+      "text": "На дороге к Богу не будет отклонений",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b655",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b656",
+      "kind": "verse",
+      "text": "Человеческая жизнь коротка, как миг",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b657",
+      "kind": "verse",
+      "text": "Упорно борются за первенство под влиянием славы, выгод и чувств",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b658",
+      "kind": "verse",
+      "text": "Не унесёшь с собой пристрастия, которые копил всю жизнь",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b659",
+      "kind": "verse",
+      "text": "Уйдёшь с пустыми руками, всё в земном мире словно дым",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b660",
+      "kind": "verse",
+      "text": "Пришли в этот мир в ожидании Творца",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b661",
+      "kind": "verse",
+      "text": "Обрести Фа, совершенствоваться в праведности и спасёнными вернуться на Небо",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b662",
+      "kind": "verse",
+      "text": "Атеизм и теория эволюции – это обман красного дьявола",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b663",
+      "kind": "verse",
+      "text": "Кем были навязаны современные представления?",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b664",
+      "kind": "verse",
+      "text": "Придерживайтесь доброты и пути традиций",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b665",
+      "kind": "verse",
+      "text": "И тогда не будет отклонений на дороге к Богу, ведущей к спасению",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b666",
+      "kind": "date",
+      "text": "27 сентября 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b667",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b668",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b669",
+      "kind": "h2",
+      "text": "Нельзя потерпеть поражение",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b670",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b671",
+      "kind": "verse",
+      "text": "Жизни перерождаются ради ожидания",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b672",
+      "kind": "verse",
+      "text": "Всё уже дошло до периода разложения и уничтожения",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b673",
+      "kind": "verse",
+      "text": "Творец заново создал новое Небесное Тело",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b674",
+      "kind": "verse",
+      "text": "Из любви ко всем живым существам.",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b675",
+      "kind": "verse",
+      "text": "Большинство людей – сошедшие в мир Боги – доверенные своих Небесных царств",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b676",
+      "kind": "verse",
+      "text": "Я распространяю правду по велению Творца",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b677",
+      "kind": "verse",
+      "text": "Не будь затронут современными представлениями и поступками",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b678",
+      "kind": "verse",
+      "text": "Ведь славу, выгоды и чувства не возьмёшь с собой на Небо",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b679",
+      "kind": "verse",
+      "text": "Атеизм и теория эволюции вредят людям",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b680",
+      "kind": "verse",
+      "text": "Придерживайся доброты и традиций, не предавай себя",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b681",
+      "kind": "verse",
+      "text": "Ради спасения живых существ твоего Небесного царства не потерпи поражение",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b682",
+      "kind": "verse",
+      "text": "1 октября 2019 года на горе Лунцюань («Источник Дракона»)",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b683",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b684",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b685",
+      "kind": "h2",
+      "text": "Я пою священную песнь",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b686",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b687",
+      "kind": "h2",
+      "text": "Я пою священную песнь",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b688",
+      "kind": "verse",
+      "text": "Мелодия несёт волны энергии, затрагивающие струны души",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b689",
+      "kind": "verse",
+      "text": "Слова направляют людей к праведному",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b690",
+      "kind": "verse",
+      "text": "Многие люди спустились в мир с Небесных миров в ожидании Милэ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b691",
+      "kind": "verse",
+      "text": "Он является воплощением Творца, который распространяет Дафа",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b692",
+      "kind": "verse",
+      "text": "Не слушайте безумных доктрин атеизма и теории эволюции",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b693",
+      "kind": "verse",
+      "text": "Современные представления и поступки тянут людей в царство демонов",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b694",
+      "kind": "verse",
+      "text": "Красный дьявол раскручивает воронку уничтожения",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b695",
+      "kind": "verse",
+      "text": "Придерживайтесь доброты и традиций, и Боги одарят вас своей благодатью",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b696",
+      "kind": "verse",
+      "text": "Дафа – это скорый поезд, ведущий к спасению, которого ты ждал тысячи лет",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b697",
+      "kind": "date",
+      "text": "3 ноября 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b698",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b699",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b700",
+      "kind": "h2",
+      "text": "Одна мысль потрясает",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b701",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b702",
+      "kind": "verse",
+      "text": "Одна мысль спасает живых существ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b703",
+      "kind": "verse",
+      "text": "В Небесном теле поднялся бешеный вихрь",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b704",
+      "kind": "verse",
+      "text": "Спуск в мир несёт множество опасностей",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b705",
+      "kind": "verse",
+      "text": "Десять тысяч дьяволов сражаются за новую Вселенную",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b706",
+      "kind": "verse",
+      "text": "Их намерения не осуществятся",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b707",
+      "kind": "verse",
+      "text": "В конце времён хаотичные боги обезумели",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b708",
+      "kind": "verse",
+      "text": "Старые силы превратились в огромных демонов",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b709",
+      "kind": "verse",
+      "text": "И будут уничтожены вслед за старой вселенной",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b710",
+      "kind": "date",
+      "text": "26 ноября 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b711",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b712",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b713",
+      "kind": "h2",
+      "text": "Что такое счастье",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b714",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b715",
+      "kind": "h2",
+      "text": "Что такое счастье",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b716",
+      "kind": "verse",
+      "text": "Богатством не купишь здоровое тело",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b717",
+      "kind": "verse",
+      "text": "Слава и чувства – это пыль, вздымаемая ветром",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b718",
+      "kind": "verse",
+      "text": "Современные представления и поступки преграждают путь на Небо",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b719",
+      "kind": "verse",
+      "text": "Неверие в Бога – это самообман",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b720",
+      "kind": "verse",
+      "text": "Традиции делают людей простыми и искренними",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b721",
+      "kind": "verse",
+      "text": "Доброта привлекает взоры Богов",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b722",
+      "kind": "verse",
+      "text": "Большинство людей являются переродившимися Богами, ожидающими Творца",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b723",
+      "kind": "verse",
+      "text": "В конце времён могут обрести Фа, заново создать божественное тело и избавиться от страданий, порождённых заблуждением",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b724",
+      "kind": "verse",
+      "text": "Спасение живых существ твоего Небесного мира – это наказ, который ты получил, спускаясь на землю",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b725",
+      "kind": "verse",
+      "text": "Дафа Великого Святого распространяется, уже звучат Небесные барабаны",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b726",
+      "kind": "verse",
+      "text": "Сколько людей очнутся ото сна и обретут ясность",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b727",
+      "kind": "verse",
+      "text": "Сколько людей будут спасены и вернутся в Небесные чертоги",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b728",
+      "kind": "date",
+      "text": "12 декабря 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b729",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b730",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b731",
+      "kind": "h2",
+      "text": "Shen Yun – это надежда",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b732",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b733",
+      "kind": "verse",
+      "text": "Для того, чтобы рассказать тебе правду",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b734",
+      "kind": "verse",
+      "text": "Я буду петь во весь голос",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b735",
+      "kind": "verse",
+      "text": "Большинство людей в мире – это переродившиеся Боги",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b736",
+      "kind": "verse",
+      "text": "Ожидающие Творца, который спасёт их и вернёт в новый Небесный рай",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b737",
+      "kind": "verse",
+      "text": "Старая вселенная рушится и именно поэтому люди пришли в этот мир",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b738",
+      "kind": "verse",
+      "text": "Атеизм и теория эволюции – это уловки, губящие людей",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b739",
+      "kind": "verse",
+      "text": "Современные представления и поступки изменяют человеческий образ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b740",
+      "kind": "verse",
+      "text": "Форму спасения люди не могут себе вообразить",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b741",
+      "kind": "verse",
+      "text": "Кто знал, что Shen Yun обладает энергией спасения",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b742",
+      "kind": "verse",
+      "text": "Небесные врата уже открыты, но это не продлится долго",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b743",
+      "kind": "verse",
+      "text": "Это милость Творца",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b744",
+      "kind": "verse",
+      "text": "Это надежда людей",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b745",
+      "kind": "date",
+      "text": "24 декабря 2019 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b746",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b747",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b748",
+      "kind": "h2",
+      "text": "Излучающий свет",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b749",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b750",
+      "kind": "verse",
+      "text": "Творец даровал жизнь людям, Богам и всему сущему",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b751",
+      "kind": "verse",
+      "text": "Он установил принцип «формирование-стабильность-разложение-уничтожение»",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b752",
+      "kind": "verse",
+      "text": "Большинство людей в мире – это переродившиеся Боги, ожидающие спасения от несчастий",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b753",
+      "kind": "verse",
+      "text": "В кругах перерождений люди утратили Божественную природу",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b754",
+      "kind": "verse",
+      "text": "Накопленные грехи живых существ создали трудности в конце кальпы",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b755",
+      "kind": "verse",
+      "text": "Современные представления и поступки ведут по пути дьявола",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b756",
+      "kind": "verse",
+      "text": "Атеизм и теория эволюции – это беспочвенная ересь",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b757",
+      "kind": "verse",
+      "text": "Хаос в обществе погружает людей в грязь",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b758",
+      "kind": "verse",
+      "text": "Красный дьявол коммунизма распространяет вирус",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b759",
+      "kind": "verse",
+      "text": "Творец уже пришёл в мир, но всё выглядит спокойно",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b760",
+      "kind": "verse",
+      "text": "Разъясняя правду, Он находит хороших людей и очищает их",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b761",
+      "kind": "verse",
+      "text": "Широко распространяется Дафа, это Он обширно излучает свет",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b762",
+      "kind": "date",
+      "text": "2020 год",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b763",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b764",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b765",
+      "kind": "h2",
+      "text": "Пришёл, чтобы тебя спасти",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b766",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b767",
+      "kind": "verse",
+      "text": "Сердце наполнено огромным милосердием",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b768",
+      "kind": "verse",
+      "text": "Доброта выковывает наши благородные тела",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b769",
+      "kind": "verse",
+      "text": "Бешеные ветры не поколеблют нас",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b770",
+      "kind": "verse",
+      "text": "В похвалах мы остаёмся спокойными, ни гордыми, ни взволнованными",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b771",
+      "kind": "verse",
+      "text": "Ведь мы пришли ради живых существ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b772",
+      "kind": "verse",
+      "text": "Большинство людей в мире являются переродившимися Богами, погружёнными в заблуждение",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b773",
+      "kind": "verse",
+      "text": "Творец уже проложил людям путь возвращения на Небо.",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b774",
+      "kind": "verse",
+      "text": "За раскрытие правды в безумный век конца времён",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b775",
+      "kind": "verse",
+      "text": "Подвергаемся репрессиям.",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b776",
+      "kind": "verse",
+      "text": "Во время бедствия наша вера не колеблется",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b777",
+      "kind": "verse",
+      "text": "Усовершенствовавшись в праведного Просветлённого праведного Фа, можно рассеять тёмные тучи",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b778",
+      "kind": "date",
+      "text": "2020 год",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b779",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b780",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b781",
+      "kind": "h2",
+      "text": "Моя песнь",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b782",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b783",
+      "kind": "verse",
+      "text": "Над моей родиной разносится одна песня.",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b784",
+      "kind": "verse",
+      "text": "Когда накатывает красная волна, не оседлайте её",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b785",
+      "kind": "verse",
+      "text": "В конце времён придёт Творец и прольёт благодатную росу",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b786",
+      "kind": "verse",
+      "text": "Люди, которые обретут спасение, будут под защитой Богов",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b787",
+      "kind": "verse",
+      "text": "Большинство людей пришли с Небес и погрузились в заблуждение",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b788",
+      "kind": "verse",
+      "text": "Современные представления и поступки ведут на опасный путь",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b789",
+      "kind": "verse",
+      "text": "Атеизм и теория эволюции – отравленное вино, которое вы пьёте",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b790",
+      "kind": "verse",
+      "text": "Не следуйте за красным дьяволом, не предавайтесь желаниям ценой своей жизни",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b791",
+      "kind": "verse",
+      "text": "Придерживайтесь доброты и традиций, дни злобной партии уже сочтены",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b792",
+      "kind": "verse",
+      "text": "Ученики Дафа распространяют правду, которая поможет вернуться на Небо",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b793",
+      "kind": "date",
+      "text": "2020 год",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b794",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b795",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b796",
+      "kind": "h2",
+      "text": "Вера",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b797",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b798",
+      "kind": "verse",
+      "text": "Поскольку в моём сердце хранится доброта",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b799",
+      "kind": "verse",
+      "text": "Поскольку я широко распространяю Дафа",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b800",
+      "kind": "verse",
+      "text": "В хаотичном мире я стою на стороне Бога",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b801",
+      "kind": "verse",
+      "text": "Во время отсева я вижу бесконечную печаль и страдания тех, кому не хватает веры в божественное",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b802",
+      "kind": "verse",
+      "text": "Творец явил Милосердие и высшую силу",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b803",
+      "kind": "verse",
+      "text": "Боги создали людей, чтобы спасти тебя и вернуть в Небесный рай",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b804",
+      "kind": "verse",
+      "text": "Сохраняйте веру, основанную на традициях",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b805",
+      "kind": "verse",
+      "text": "Не становитесь злобными тиграми и волками дьяволов",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b806",
+      "kind": "verse",
+      "text": "Следуйте по дороге Бога и обретёте счастье и благополучие",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b807",
+      "kind": "verse",
+      "text": "Ибо Вселенную и все многочисленные жизни создал Он",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b808",
+      "kind": "date",
+      "text": "2020 год",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b809",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b810",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b811",
+      "kind": "h2",
+      "text": "В хаотичном мире всё зависит от сердца человека",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b812",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b813",
+      "kind": "verse",
+      "text": "Почему в мире такой хаос",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b814",
+      "kind": "verse",
+      "text": "Недобрые сердца людей порождают бедствия",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b815",
+      "kind": "verse",
+      "text": "В конце времён неверие в Бога развеет жизнь в прах",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b816",
+      "kind": "verse",
+      "text": "Современные представления и поступки превращают людей в попутчиков дьявола",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b817",
+      "kind": "verse",
+      "text": "Боги создали людей не для того, чтобы они тут жили, загнивая,",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b818",
+      "kind": "verse",
+      "text": "А для того, чтобы дождаться предоставленного Богом шанса возвращения на Небо",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b819",
+      "kind": "verse",
+      "text": "Творец вращает Фалунь, проявляя безграничную Божественную милость",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b820",
+      "kind": "verse",
+      "text": "Слава, выгода и чувства – это не те чаяния, ради которых вы пришли в этот мир",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b821",
+      "kind": "verse",
+      "text": "Держитесь подальше от злобной партии, и сможете избежать большого бедствия в конце времён",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b822",
+      "kind": "verse",
+      "text": "Если останетесь после большого отсева, это будет вашей победой",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b823",
+      "kind": "date",
+      "text": "2020 год",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b824",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b825",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b826",
+      "kind": "h2",
+      "text": "Человеческое сердце создаёт преграду",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b827",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b828",
+      "kind": "verse",
+      "text": "Ожидание с давних времён.",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b829",
+      "kind": "verse",
+      "text": "Слышен древний зов.",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b830",
+      "kind": "verse",
+      "text": "Большинство людей пришли с Неба, дав обет",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b831",
+      "kind": "verse",
+      "text": "Перерождаясь снова и снова, погрузились в мирскую суету",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b832",
+      "kind": "verse",
+      "text": "Общественные нравы портятся изо дня в день, человеческие сердца возбуждены",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b833",
+      "kind": "verse",
+      "text": "За атеизмом и теорией эволюции стоит Сатана",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b834",
+      "kind": "verse",
+      "text": "Творец заново сотворил Вселенную, чтобы избежать небесного бедствия",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b835",
+      "kind": "verse",
+      "text": "В конце времён вращает Фалунь, спасая людей, возвращая [их] обратно на Небо",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b836",
+      "kind": "verse",
+      "text": "Живые существа уже совершенствуются, уже изучают спасительный Дафа",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b837",
+      "kind": "verse",
+      "text": "Сколько людей обретут спасение, сколько будут сожалеть",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b838",
+      "kind": "verse",
+      "text": "Спасать людей не трудно, но преграждают человеческие сердца",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b839",
+      "kind": "date",
+      "text": "21 января 2020 года, Лондон",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b840",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b841",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b842",
+      "kind": "h2",
+      "text": "Редчайший шанс выпадает только один раз – именно сейчас",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b843",
+      "kind": "verse",
+      "text": "Путь на Небо существует, и это не грёзы",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b844",
+      "kind": "verse",
+      "text": "Дафа, ведущий на Небеса, обширно спасает живых существ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b845",
+      "kind": "verse",
+      "text": "Тысячи лет ожидания были только ради этой жизни",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b846",
+      "kind": "verse",
+      "text": "В этот период в мир пришёл Творец для Исправления Закона",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b847",
+      "kind": "verse",
+      "text": "Современные представления и поведение – одурачивание себя",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b848",
+      "kind": "verse",
+      "text": "За атеизмом и теорией эволюции скачет злой призрак",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b849",
+      "kind": "verse",
+      "text": "Большинство людей – воплощённые Боги с миссией",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b850",
+      "kind": "verse",
+      "text": "Ждут Творца, чтобы поклониться Ему и обрести спасение",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b851",
+      "kind": "verse",
+      "text": "Он призывает нас нести людям правду",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b852",
+      "kind": "verse",
+      "text": "Он призывает нас широко распространять Дафа",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b853",
+      "kind": "date",
+      "text": "19 февраля 2020 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b854",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b855",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b856",
+      "kind": "h2",
+      "text": "Человеческая жизнь – это ожидание",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b857",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b858",
+      "kind": "h2",
+      "text": "Человеческая жизнь – это ожидание",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b859",
+      "kind": "verse",
+      "text": "Многие люди в мире – это переродившиеся Боги, пришедшие с Небес",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b860",
+      "kind": "verse",
+      "text": "Перерождались только ради ожидания Творца, именно ради этого.",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b861",
+      "kind": "verse",
+      "text": "Он спас Вселенную от распада и жизни – от разложения",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b862",
+      "kind": "verse",
+      "text": "Современными представлениями люди губят себя",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b863",
+      "kind": "verse",
+      "text": "Именно неверие в Бога вызвало пандемию, охватившую всю планету",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b864",
+      "kind": "verse",
+      "text": "За крайностями мышления – козни красного дьявола",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b865",
+      "kind": "verse",
+      "text": "В процессе отсева последователи Дафа с помощью правды вытаскивают людей на путь спасения",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b866",
+      "kind": "verse",
+      "text": "Ибо это повеление, данное Творцом",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b867",
+      "kind": "date",
+      "text": "18 июня 2020 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b868",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b869",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b870",
+      "kind": "h2",
+      "text": "Снова проявится милосердие",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b871",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b872",
+      "kind": "verse",
+      "text": "У тех, кто останется после отсева, на сердце ещё не будет покоя",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b873",
+      "kind": "verse",
+      "text": "Гул многочисленных споров утихнет",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b874",
+      "kind": "verse",
+      "text": "Добрыми словами без устали разъясняем правду",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b875",
+      "kind": "verse",
+      "text": "Сколько людей смогут измениться и принять доброту",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b876",
+      "kind": "verse",
+      "text": "На Землю вернётся весна, Небо и Земля прояснятся",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b877",
+      "kind": "verse",
+      "text": "Живые существа будут приветствовать вернувшихся на Небо царей",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b878",
+      "kind": "verse",
+      "text": "Во время Исправления Законом человеческого мира снова будет явлено Милосердие",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b879",
+      "kind": "verse",
+      "text": "Ещё будут смотреть, различают ли люди добро и зло",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b880",
+      "kind": "date",
+      "text": "17 сентября 2020 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b881",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b882",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b883",
+      "kind": "h2",
+      "text": "Аромат Милосердия",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b884",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b885",
+      "kind": "verse",
+      "text": "Стою на улице, в моём сердце печаль",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b886",
+      "kind": "verse",
+      "text": "Над головами людей нависло огромное бедствие конца времён",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b887",
+      "kind": "verse",
+      "text": "Куда спешат люди в своей суете",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b888",
+      "kind": "verse",
+      "text": "Дафа, спасающий жизни, широко открыл Небесные врата",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b889",
+      "kind": "verse",
+      "text": "Предлагаю листовки с правдой",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b890",
+      "kind": "verse",
+      "text": "Это Создатель велел мне помочь людям",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b891",
+      "kind": "verse",
+      "text": "Большинство людей – это переродившиеся и ставшие людьми Боги",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b892",
+      "kind": "verse",
+      "text": "Атеизм и теория эволюции – это одурманивающее зелье",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b893",
+      "kind": "verse",
+      "text": "Современными представлениями и поступками люди сами себе вредят",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b894",
+      "kind": "verse",
+      "text": "Правда об этом поможет людям обрести благоденствие",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b895",
+      "kind": "verse",
+      "text": "Посреди этого хаоса от неё исходит аромат милосердия",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b896",
+      "kind": "date",
+      "text": "27 сентября 2020 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b897",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b898",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b899",
+      "kind": "h2",
+      "text": "Сердца людей раскрываются через добро и зло",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b900",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b901",
+      "kind": "verse",
+      "text": "Я пою об истине в мирской суете",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b902",
+      "kind": "verse",
+      "text": "Не воспеваю нежных чувств между мужчиной и женщиной",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b903",
+      "kind": "verse",
+      "text": "В конце времён люди находятся в опасности",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b904",
+      "kind": "verse",
+      "text": "Отсев и спасение уже прямо перед глазами",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b905",
+      "kind": "verse",
+      "text": "В противостоянии добра и зла смотрят на сердце человека",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b906",
+      "kind": "verse",
+      "text": "Вокруг вас проявляется добро и зло",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b907",
+      "kind": "verse",
+      "text": "Почитать добро или следовать за злом – вам самим решать",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b908",
+      "kind": "verse",
+      "text": "После большого бедствия останутся только добродетельные",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b909",
+      "kind": "date",
+      "text": "1 ноября 2020 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b910",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b911",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b912",
+      "kind": "h2",
+      "text": "Выбор",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b913",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b914",
+      "kind": "verse",
+      "text": "Вселенная чистая и великолепная, красный дьявол создаёт хаос",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b915",
+      "kind": "verse",
+      "text": "Великую и могущественную страну окутал обман",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b916",
+      "kind": "verse",
+      "text": "Обществом манипулируют, погружая людей в безысходность",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b917",
+      "kind": "verse",
+      "text": "Когда вернутся праведность и совесть",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b918",
+      "kind": "date",
+      "text": "8 ноября 2020 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b919",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b920",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b921",
+      "kind": "h2",
+      "text": "Фа находится в человеческом мире",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b922",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b923",
+      "kind": "verse",
+      "text": "Громко пою, чтобы сердечные думы излить",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b924",
+      "kind": "verse",
+      "text": "Большинство мирских людей пришли с Неба",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b925",
+      "kind": "verse",
+      "text": "Перерождались снова и снова",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b926",
+      "kind": "verse",
+      "text": "Ради обретения Фа погрузились в заблуждение",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b927",
+      "kind": "verse",
+      "text": "Священный Творец пришёл в дольний мир",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b928",
+      "kind": "verse",
+      "text": "В хаотичном мире спокойно созерцает красных, чёрных и белых",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b929",
+      "kind": "verse",
+      "text": "Атеизм и теория эволюции – это ложные доктрины",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b930",
+      "kind": "verse",
+      "text": "Красный дьявол бесчинствует в мире подобно раковой опухоли",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b931",
+      "kind": "verse",
+      "text": "Современные представления – это деградация",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b932",
+      "kind": "verse",
+      "text": "[Он] с усилием сдерживает свирепые волны, уничтожая туман зла",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b933",
+      "kind": "verse",
+      "text": "С безграничной Великой милостью исправляет человеческий мир",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b934",
+      "kind": "verse",
+      "text": "Небо и Земля проясняются, становясь подобными легендарному острову бессмертных, Пэнлаю",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b935",
+      "kind": "date",
+      "text": "8 ноября 2020 года",
+      "align": "center",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b936",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    },
+    {
+      "id": "b937",
+      "kind": "p",
+      "text": " ",
+      "align": "left",
+      "file": "HongYin6.html"
+    }
+  ],
+  "toc": [
+    {
+      "label": "Пою ради живых существ",
+      "blockId": "b69",
+      "level": 2
+    },
+    {
+      "label": "Только Творец может спасти тебя",
+      "blockId": "b85",
+      "level": 2
+    },
+    {
+      "label": "Соглашение",
+      "blockId": "b112",
+      "level": 2
+    },
+    {
+      "label": "Тоска ученика",
+      "blockId": "b126",
+      "level": 2
+    },
+    {
+      "label": "После пробуждения наступит ясность",
+      "blockId": "b140",
+      "level": 2
+    },
+    {
+      "label": "Только ради того, чтобы вернуться на Небо в этой жизни",
+      "blockId": "b159",
+      "level": 2
+    },
+    {
+      "label": "Ученики Дафа ведут за собой",
+      "blockId": "b175",
+      "level": 2
+    },
+    {
+      "label": "Ученики Дафа ведут за собой\n7 сентября 2018 года",
+      "blockId": "b186",
+      "level": 2
+    },
+    {
+      "label": "Возвращаясь в Три Сферы",
+      "blockId": "b190",
+      "level": 2
+    },
+    {
+      "label": "Ради тебя и всех живых существ",
+      "blockId": "b199",
+      "level": 2
+    },
+    {
+      "label": "Любовь ученика Дафа",
+      "blockId": "b215",
+      "level": 2
+    },
+    {
+      "label": "Упорствуют в своих заблуждениях",
+      "blockId": "b229",
+      "level": 2
+    },
+    {
+      "label": "Нет другого выбора",
+      "blockId": "b240",
+      "level": 2
+    },
+    {
+      "label": "Превратятся в прах",
+      "blockId": "b256",
+      "level": 2
+    },
+    {
+      "label": "Божественное откровение",
+      "blockId": "b265",
+      "level": 2
+    },
+    {
+      "label": "Милоcердие без слов",
+      "blockId": "b281",
+      "level": 2
+    },
+    {
+      "label": "Житейские бури",
+      "blockId": "b293",
+      "level": 2
+    },
+    {
+      "label": "Понявший услышанное обретёт счастье",
+      "blockId": "b302",
+      "level": 2
+    },
+    {
+      "label": "Смести мирскую пыль",
+      "blockId": "b317",
+      "level": 2
+    },
+    {
+      "label": "Священность",
+      "blockId": "b332",
+      "level": 2
+    },
+    {
+      "label": "Пророчество",
+      "blockId": "b348",
+      "level": 2
+    },
+    {
+      "label": "Направление к спасению",
+      "blockId": "b365",
+      "level": 2
+    },
+    {
+      "label": "Новое пятитысячелетие",
+      "blockId": "b383",
+      "level": 2
+    },
+    {
+      "label": "Танцоры Shen Yun",
+      "blockId": "b392",
+      "level": 2
+    },
+    {
+      "label": "Вернитесь на Небо, совершенствуясь по Дафа",
+      "blockId": "b401",
+      "level": 2
+    },
+    {
+      "label": "Бедствие",
+      "blockId": "b419",
+      "level": 2
+    },
+    {
+      "label": "Созерцая Луну",
+      "blockId": "b432",
+      "level": 2
+    },
+    {
+      "label": "Трудно скрыть",
+      "blockId": "b445",
+      "level": 2
+    },
+    {
+      "label": "Взойти на Корабль спасения",
+      "blockId": "b461",
+      "level": 2
+    },
+    {
+      "label": "Отбрось человеческое сердце, и проявится путь к Богу",
+      "blockId": "b477",
+      "level": 2
+    },
+    {
+      "label": "Те, кто упорствует в своих заблуждениях, пребывают в иллюзии",
+      "blockId": "b492",
+      "level": 2
+    },
+    {
+      "label": "Неверящий – глупец",
+      "blockId": "b501",
+      "level": 2
+    },
+    {
+      "label": "Обрести спасение, идя по пути к Богу",
+      "blockId": "b514",
+      "level": 2
+    },
+    {
+      "label": "Сочинение",
+      "blockId": "b529",
+      "level": 2
+    },
+    {
+      "label": "Сколько тех, кому посчастливится",
+      "blockId": "b542",
+      "level": 2
+    },
+    {
+      "label": "Святая Благодать",
+      "blockId": "b556",
+      "level": 2
+    },
+    {
+      "label": "Ухватить нить предопределённости",
+      "blockId": "b573",
+      "level": 2
+    },
+    {
+      "label": "Неустанно тружусь ради этого",
+      "blockId": "b586",
+      "level": 2
+    },
+    {
+      "label": "Кто знает принципы",
+      "blockId": "b602",
+      "level": 2
+    },
+    {
+      "label": "Трудно спасать людей, трудно спасти самого себя",
+      "blockId": "b618",
+      "level": 2
+    },
+    {
+      "label": "Совершенствование по Дафа – это путь возвращения на Небо",
+      "blockId": "b631",
+      "level": 2
+    },
+    {
+      "label": "Совершенствование по Дафа – это путь возвращения на Небо\n27 сентября 2019 года",
+      "blockId": "b641",
+      "level": 2
+    },
+    {
+      "label": "Впечатление",
+      "blockId": "b645",
+      "level": 2
+    },
+    {
+      "label": "Нельзя потерпеть поражение",
+      "blockId": "b669",
+      "level": 2
+    },
+    {
+      "label": "Я пою священную песнь",
+      "blockId": "b685",
+      "level": 2
+    },
+    {
+      "label": "Одна мысль потрясает",
+      "blockId": "b700",
+      "level": 2
+    },
+    {
+      "label": "Что такое счастье",
+      "blockId": "b713",
+      "level": 2
+    },
+    {
+      "label": "Shen Yun – это надежда",
+      "blockId": "b731",
+      "level": 2
+    },
+    {
+      "label": "Излучающий свет",
+      "blockId": "b748",
+      "level": 2
+    },
+    {
+      "label": "Пришёл, чтобы тебя спасти",
+      "blockId": "b765",
+      "level": 2
+    },
+    {
+      "label": "Моя песнь",
+      "blockId": "b781",
+      "level": 2
+    },
+    {
+      "label": "Вера",
+      "blockId": "b796",
+      "level": 2
+    },
+    {
+      "label": "В хаотичном мире всё зависит от сердца человека",
+      "blockId": "b811",
+      "level": 2
+    },
+    {
+      "label": "Человеческое сердце создаёт преграду",
+      "blockId": "b826",
+      "level": 2
+    },
+    {
+      "label": "Редчайший шанс выпадает только один раз – именно сейчас",
+      "blockId": "b842",
+      "level": 2
+    },
+    {
+      "label": "Человеческая жизнь – это ожидание",
+      "blockId": "b856",
+      "level": 2
+    },
+    {
+      "label": "Снова проявится милосердие",
+      "blockId": "b870",
+      "level": 2
+    },
+    {
+      "label": "Аромат Милосердия",
+      "blockId": "b883",
+      "level": 2
+    },
+    {
+      "label": "Сердца людей раскрываются через добро и зло",
+      "blockId": "b899",
+      "level": 2
+    },
+    {
+      "label": "Выбор",
+      "blockId": "b912",
+      "level": 2
+    },
+    {
+      "label": "Фа находится в человеческом мире",
+      "blockId": "b921",
+      "level": 2
+    }
+  ]
+}

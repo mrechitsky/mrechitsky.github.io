@@ -1,0 +1,8 @@
+:HL["/_next/static/chunks/28lm53y9242ni.css","style"]
+:HL["/_next/static/chunks/2-ho1wuh9o96q.css","style"]
+:HL["/_next/static/chunks/2c_-2s0tn_nkn.css","style"]
+:HC["/",""]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"bookId","t":"d","k":"new-zealand-1999","s":[]},"h":65632,"c":"$Q3"}]]
+1:[["children",{"s":"read","h":131168,"c":"$Q2"}]]
+0:{"b":"XgchjDP98KXJHceN7GqJ3","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
